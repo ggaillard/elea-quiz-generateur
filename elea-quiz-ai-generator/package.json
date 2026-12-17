@@ -76,7 +76,7 @@
     "@typescript-eslint/eslint-plugin": "^6.21.0",
     "@typescript-eslint/parser": "^6.21.0",
     "@vitejs/plugin-react": "^4.2.1",
-    "@vitest/ui": "^1.6.1",
+    "@vitest/ui": "^5.1.2",
     "autoprefixer": "^10.4.17",
     "c8": "^9.1.0",
     "eslint": "^8.56.0",
@@ -87,8 +87,8 @@
     "puppeteer": "^19.11.1",
     "tailwindcss": "^3.4.1",
     "typescript": "^5.2.2",
-    "vite": "^5.1.0",
-    "vitest": "^1.6.1"
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
   },
   "keywords": [
     "quiz",
